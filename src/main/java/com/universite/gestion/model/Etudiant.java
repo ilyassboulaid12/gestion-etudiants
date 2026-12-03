@@ -15,7 +15,6 @@ public class Etudiant {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @NotBlank(message = "Le nom est obligatoire")
     private String nom;
 
     @NotBlank(message = "L'email est obligatoire")
